@@ -1,0 +1,37 @@
+{
+  "selected": "continuation",
+  "methods": [
+    {
+      "variant": "continuation",
+      "best_epoch": 1200,
+      "best_seen_macro_relative_l2": 0.01785964146256447,
+      "initial_seen_macro_relative_l2": 0.02961592935025692,
+      "span_weights": {
+        "1": 1.0,
+        "2": 1.0,
+        "4": 1.0,
+        "6": 1.0,
+        "8": 1.0
+      },
+      "seconds": 7.399369853083044,
+      "parameters": 9880
+    },
+    {
+      "variant": "span_weighted",
+      "best_epoch": 1200,
+      "best_seen_macro_relative_l2": 0.01799311675131321,
+      "initial_seen_macro_relative_l2": 0.02961592935025692,
+      "span_weights": {
+        "1": 0.4984343945980072,
+        "2": 0.8028416633605957,
+        "4": 1.0922333002090454,
+        "6": 1.0802861452102661,
+        "8": 1.526204228401184
+      },
+      "seconds": 7.399366808123887,
+      "parameters": 9880
+    }
+  ],
+  "frozen_before_test": true,
+  "criterion": "Macro average seen-span relative POD L2"
+}

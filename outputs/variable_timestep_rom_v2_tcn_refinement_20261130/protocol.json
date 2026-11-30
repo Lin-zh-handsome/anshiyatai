@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "case": "XForceOnly_1x",
+  "pod_rank": 8,
+  "lag": 4,
+  "width": 32,
+  "architecture": "Unchanged ConditionalTCN, two causal convolutions, kernel 3, dilations 1/2",
+  "train_spans_ms": [
+    1,
+    2,
+    4,
+    6,
+    8
+  ],
+  "test_spans_ms": [
+    3,
+    5,
+    7
+  ],
+  "seed": 20261113,
+  "epochs": 1200,
+  "learning_rate": 0.0003,
+  "min_lr": 1e-05,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "initial_checkpoint": "/home/robot/Project/anshiyatai/outputs/variable_timestep_rom_v2_optimization/weighted_v2.pt",
+  "variants": [
+    "continuation",
+    "span_weighted"
+  ],
+  "selection": "Minimum arithmetic mean seen-span relative POD L2; no held-span results used.",
+  "weighting": "Initial seen-span relative L2 divided by mean, clipped to [0.5,2] then normalized to mean 1. Fixed during fitting.",
+  "history": "Four true 1 ms histories. Known history/future force. No predicted history, no rollout.",
+  "device": "cpu",
+  "threads_per_process": 2,
+  "parallel_processes": 2,
+  "limitation": "All 101 frames fit the existing POD. Same learned trajectory and previously studied held-span windows."
+}
