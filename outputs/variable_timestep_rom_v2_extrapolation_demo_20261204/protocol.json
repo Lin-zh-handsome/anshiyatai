@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "case": "XForceOnly_1x",
+  "nodes": 267801,
+  "frames": 101,
+  "train_spans_ms": [
+    1,
+    2,
+    4,
+    6,
+    8
+  ],
+  "interpolation_spans_ms": [
+    3,
+    5,
+    7
+  ],
+  "seen_reference_ms": [
+    8
+  ],
+  "extrapolation_spans_ms": [
+    9,
+    10,
+    12
+  ],
+  "history_length": 4,
+  "pod_rank": 8,
+  "width": 32,
+  "frozen_checkpoint": "/home/robot/Project/anshiyatai/outputs/variable_timestep_rom_v2_tcn_refinement_20261130/selected_best.pt",
+  "training_runs": 0,
+  "model_selection_runs": 0,
+  "time_scale_ms": 8,
+  "normalized_extrapolation_spans": [
+    1.125,
+    1.25,
+    1.5
+  ],
+  "input": "Four true consecutive 1 ms states at or before anchor, historical force, complete known future force, true target span.",
+  "target_input_used": false,
+  "rollout": false,
+  "extrapolation_direction": "Prediction span above training maximum, on the same learned trajectory.",
+  "pod_fit": "All 101 snapshots, unchanged from V2; not a held-out trajectory or load case.",
+  "prediction_field_storage": "Three full-field outputs for anchor 47 ms, spans 9/10/12 ms; all-window POD predictions retained separately.",
+  "baseline": "Raw measured full-field hold and last-two-frame constant velocity, same true history.",
+  "resource": "CPU, 2 Torch threads; no GPU usage"
+}

@@ -1,0 +1,42 @@
+{
+  "in_range_model_equivalence": [
+    {
+      "step_ms": 1,
+      "max_absolute_normalized_coefficient_difference": 0.0
+    },
+    {
+      "step_ms": 2,
+      "max_absolute_normalized_coefficient_difference": 0.0
+    },
+    {
+      "step_ms": 3,
+      "max_absolute_normalized_coefficient_difference": 0.0
+    },
+    {
+      "step_ms": 4,
+      "max_absolute_normalized_coefficient_difference": 0.0
+    },
+    {
+      "step_ms": 5,
+      "max_absolute_normalized_coefficient_difference": 3.5762786865234375e-07
+    },
+    {
+      "step_ms": 6,
+      "max_absolute_normalized_coefficient_difference": 7.152557373046875e-07
+    },
+    {
+      "step_ms": 7,
+      "max_absolute_normalized_coefficient_difference": 4.76837158203125e-07
+    },
+    {
+      "step_ms": 8,
+      "max_absolute_normalized_coefficient_difference": 0.0
+    }
+  ],
+  "causal_histories": true,
+  "target_times_real": true,
+  "complete_future_force_mean_verified": true,
+  "test_span_selection": "9/10/12 ms declared before evaluation; no training or post-test model selection",
+  "full_field_history_to_prediction_relative_difference": 0.0,
+  "full_field_inference_example": "History 44-47 ms to 56/57/59 ms, no target displacement input"
+}
